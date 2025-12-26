@@ -1,5 +1,5 @@
 cat > .gitignore <<'EOF'
-# python
+# --- Python & Environment ---
 __pycache__/
 *.py[cod]
 *.pyo
@@ -10,53 +10,70 @@ build/
 .eggs/
 .venv/
 venv/
+ENV/
+.env
 
-# logs & checkpoints
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# --- Logs & Checkpoints (Training) ---
 *.log
 runs/
 wandb/
 tensorboard/
+logs/
+lightning_logs/
 
-# datasets / outputs
+# --- Datasets / Outputs / Temp ---
 data/
+dataset/
+datasets/
 output/
 outputs/
 results/
 tmp/
 autodl-tmp/
+temp/
 
-# weights / archives
+# --- Weights / Models / Large Files ---
+# PyTorch
 *.pth
 *.pt
 *.ckpt
+*.bin
 *.pth.tar
+
+# HuggingFace / Large Models
+*.safetensors
+*.onnx
+*.h5
+*.tflite
+
+# Archives
 *.zip
 *.tar
 *.tar.gz
+*.tgz
 *.7z
+*.rar
 
-# compiled / binary artifacts
+# Specific Heavy Folders (from your request)
+pretrain/
+pretrain_models/
+
+# --- Compiled / Binary Artifacts ---
 *.so
 *.dll
 *.dylib
 *.o
 *.a
 *.cu.o
-*.pyd
+*.exe
 
-# IDE
+# --- IDE / System ---
 .vscode/
 .idea/
+.DS_Store
+Thumbs.db
 EOF
-
-# weights / archives
-pretrain/
-*.zip
-*.pth
-*.pth.tar
-*.pt
-*.ckpt
-
-# binaries
-*.so
-.eggs/
