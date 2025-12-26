@@ -1,0 +1,62 @@
+cat > .gitignore <<'EOF'
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+
+# logs & checkpoints
+*.log
+runs/
+wandb/
+tensorboard/
+
+# datasets / outputs
+data/
+output/
+outputs/
+results/
+tmp/
+autodl-tmp/
+
+# weights / archives
+*.pth
+*.pt
+*.ckpt
+*.pth.tar
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# compiled / binary artifacts
+*.so
+*.dll
+*.dylib
+*.o
+*.a
+*.cu.o
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+EOF
+
+# weights / archives
+pretrain/
+*.zip
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+
+# binaries
+*.so
+.eggs/
